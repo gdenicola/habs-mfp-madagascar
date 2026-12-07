@@ -1,0 +1,31 @@
+# Data and outputs are never committed: the clinic data are restricted.
+data/*
+!data/README.md
+output/
+
+# Data and model files anywhere in the repository
+*.rds
+*.RData
+*.rda
+*.feather
+*.gpkg
+*.nc
+*.grib
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.xlsx
+*.csv
+
+# R and RStudio
+.Rproj.user/
+.Rhistory
+.Rapp.history
+.Ruserdata
+.RDataTmp
+Rplots.pdf
+
+# OS
+.DS_Store
